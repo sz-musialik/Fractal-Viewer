@@ -6,7 +6,7 @@ Currently, the application supports viewing a simulation for the subsequent iter
 
 The Mandelbrot set is a two-dimensional complex plane, described by the recursive equation:
 ```math
-z_{k+1} = z_k + c
+z_{k+1} = (z_k)^2 + c
 ```
 where:
 - $z_0 = 0$,
